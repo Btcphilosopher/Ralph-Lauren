@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Fashion",
+  "description": "A premium luxury fashion retail and shopping application inspired by the classic American lifestyle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
